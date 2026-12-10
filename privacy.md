@@ -1,6 +1,6 @@
 # Privacy Policy — Preflight for Jira
 
-Last updated: 2026-12-06
+Last updated: 2026-12-10
 
 **Who we are.** Preflight for Jira ("the app") is provided by Yvoo Lab, France ("we"). Contact: yvoolab@gmail.com.
 
@@ -19,5 +19,7 @@ Last updated: 2026-12-06
 **Responsibility.** We, not Atlassian, are responsible for the app's processing of your data. Atlassian's own processing is governed by Atlassian's privacy policy.
 
 **Your rights.** Because we store no personal data, there is nothing for us to export or delete. Requests about data stored in your Jira site go to your site administrator and Atlassian. For questions or requests under the GDPR or other laws, contact yvoolab@gmail.com.
+
+You may lodge a complaint with your data protection authority (in France: CNIL, www.cnil.fr). This page is hosted on GitHub Pages (GitHub, Inc.).
 
 **Changes.** We will update this page and the "Last updated" date if the app's data handling changes, and will notify Atlassian as the Marketplace Partner Agreement requires.
